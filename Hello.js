@@ -1,1 +1,7 @@
-console.log("Hello, Git")
+console.log("Hello, Git");
+
+const add = (a, b) => {
+  return a + b;
+};
+
+console.log(add(2, 3));
